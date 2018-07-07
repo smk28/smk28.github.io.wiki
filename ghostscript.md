@@ -1,0 +1,1 @@
+https://superuser.com/questions/168444/using-ghostscript-to-convert-multi-page-pdf-into-single-jpg
