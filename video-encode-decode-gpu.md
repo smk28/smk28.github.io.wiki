@@ -1,0 +1,1 @@
+https://developer.nvidia.com/video-encode-decode-gpu-support-matrix
